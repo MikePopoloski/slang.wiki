@@ -1,5 +1,3 @@
-# slang - SystemVerilog Language Services
-
 ## Introduction
 
 As FPGAs become more prevalent and drive broader adoption and interest in hardware development, the need for good tooling becomes more and more paramount. The SystemVerilog language, though perhaps overly complicated, adds many useful abstractions that ease the burden of designing and building hardware projects. Unfortunately, the current offerings for HDLs and development tools are severely lacking; they often cost absurdly large sums of money, don't even support basic language features, and are fragile and break in all sorts of mysterious ways. Those coming from a software background will find these tools archaic and frustrating to use.
